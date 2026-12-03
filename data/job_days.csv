@@ -1,0 +1,369 @@
+job_day_id,job,date,weekday,stage,crew_size,planned_size,crew_lead,members,max_hours_before,has_temp,has_new_hire,breakage_events,breakage_cost
+JD0001,J-1001,2025-09-01,Mon,warehouse,4,4,True,Lead 1;Agency 0;Tech 04;Tech 05,0.0,True,False,0,0.0
+JD0002,J-1002,2025-09-01,Mon,mitigation,4,5,True,Lead 2;Tech 08;Tech 02;Agency 2,0.0,True,False,0,0.0
+JD0003,J-1003,2025-09-01,Mon,move_back,3,3,True,Lead 3;Agency 3;Tech 01,0.0,True,False,0,0.0
+JD0004,J-1004,2025-09-01,Mon,pack_out,2,2,False,Agency 5;Tech 07,0.0,True,False,0,0.0
+JD0005,J-1005,2025-09-01,Mon,delivery,2,3,False,Tech 03;Agency 1,0.0,True,False,0,0.0
+JD0006,J-1006,2025-09-01,Mon,delivery,2,2,False,Tech 06;Agency 4,0.0,True,False,0,0.0
+JD0007,J-1007,2025-09-02,Tue,pack_out,4,4,True,Lead 1;Tech 03;Tech 08;Tech 06,9.91,False,False,2,426.28
+JD0008,J-1008,2025-09-02,Tue,mitigation,3,3,True,Lead 2;Tech 05;Tech 02,9.49,False,False,0,0.0
+JD0009,J-1009,2025-09-02,Tue,delivery,3,3,True,Lead 3;Agency 6;Tech 04,8.01,True,False,0,0.0
+JD0010,J-1010,2025-09-02,Tue,pack_out,2,3,False,Tech 01;Tech 07,9.76,False,False,0,0.0
+JD0011,J-1011,2025-09-03,Wed,delivery,4,4,True,Lead 1;Tech 08;Agency 9;Tech 02,20.3,True,False,0,0.0
+JD0012,J-1012,2025-09-03,Wed,mitigation,3,3,True,Lead 2;Tech 05;Tech 06,18.03,False,False,0,0.0
+JD0013,J-1013,2025-09-03,Wed,mitigation,3,3,True,Lead 3;Agency 8;Tech 03,18.42,True,False,0,0.0
+JD0014,J-1014,2025-09-03,Wed,warehouse,2,2,False,Tech 04;Tech 01,16.42,False,False,0,0.0
+JD0015,J-1015,2025-09-03,Wed,cleaning,2,2,False,Tech 07;Agency 7,19.17,True,False,0,0.0
+JD0016,J-1016,2025-09-04,Thu,delivery,4,4,True,Lead 1;Tech 08;Tech 07;Tech 04,29.6,False,False,0,0.0
+JD0017,J-1017,2025-09-04,Thu,move_back,4,4,True,Lead 3;Tech 06;Tech 03;Tech 05,27.01,False,False,0,0.0
+JD0018,J-1018,2025-09-04,Thu,warehouse,2,3,False,Tech 01;Tech 02,26.27,False,False,0,0.0
+JD0019,J-1019,2025-09-05,Fri,delivery,4,4,True,Lead 1;Agency 17;Agency 11;Tech 02,34.62,True,False,1,363.98
+JD0020,J-1020,2025-09-05,Fri,pack_out,4,4,True,Lead 2;Agency 15;Tech 08;Agency 16,37.6,True,False,0,0.0
+JD0021,J-1021,2025-09-05,Fri,mitigation,4,4,True,Lead 3;Agency 10;Tech 03;Tech 07,37.49,True,False,0,0.0
+JD0022,J-1022,2025-09-05,Fri,mitigation,2,2,False,Agency 13;Agency 14,0.0,True,False,0,0.0
+JD0023,J-1023,2025-09-05,Fri,cleaning,2,2,False,Agency 12;Tech 04,32.65,True,False,0,0.0
+JD0024,J-1024,2025-09-05,Fri,cleaning,2,2,False,Tech 06;Tech 01,33.69,False,False,0,0.0
+JD0025,J-1025,2025-09-08,Mon,move_back,4,4,True,Lead 1;Tech 04;Agency 21;Tech 20,0.0,True,True,0,0.0
+JD0026,J-1026,2025-09-08,Mon,move_back,4,4,True,Lead 2;Tech 02;Agency 20;Tech 10,0.0,True,True,0,0.0
+JD0027,J-1027,2025-09-08,Mon,move_back,3,3,True,Lead 3;Tech 05;Tech 08,0.0,False,False,0,0.0
+JD0028,J-1028,2025-09-08,Mon,cleaning,2,3,False,Tech 03;Tech 07,0.0,False,False,0,0.0
+JD0029,J-1029,2025-09-08,Mon,mitigation,2,2,False,Agency 18;Agency 19,0.0,True,False,0,0.0
+JD0030,J-1030,2025-09-08,Mon,mitigation,2,2,False,Tech 01;Tech 06,0.0,False,False,0,0.0
+JD0031,J-1031,2025-09-09,Tue,cleaning,4,4,True,Lead 1;Tech 08;Tech 04;Agency 23,9.24,True,False,0,0.0
+JD0032,J-1032,2025-09-09,Tue,warehouse,4,4,True,Lead 2;Tech 06;Agency 22;Tech 02,11.48,True,False,0,0.0
+JD0033,J-1033,2025-09-09,Tue,move_back,4,4,True,Lead 3;Tech 07;Tech 03;Tech 01,9.85,False,False,0,0.0
+JD0034,J-1034,2025-09-09,Tue,mitigation,2,2,False,Tech 10;Tech 05,10.16,False,True,0,0.0
+JD0035,J-1035,2025-09-09,Tue,delivery,2,2,False,Agency 24;Tech 20,7.58,True,True,0,0.0
+JD0036,J-1036,2025-09-10,Wed,pack_out,4,4,True,Lead 1;Tech 03;Tech 10;Tech 01,17.74,False,True,0,0.0
+JD0037,J-1037,2025-09-10,Wed,delivery,3,3,True,Lead 2;Tech 05;Tech 07,18.02,False,False,0,0.0
+JD0038,J-1038,2025-09-10,Wed,delivery,3,3,True,Lead 3;Tech 04;Tech 08,17.97,False,False,0,0.0
+JD0039,J-1039,2025-09-10,Wed,warehouse,2,2,False,Agency 25;Tech 02,17.19,True,False,0,0.0
+JD0040,J-1040,2025-09-10,Wed,delivery,2,2,False,Tech 06;Tech 20,18.1,False,True,0,0.0
+JD0041,J-1041,2025-09-11,Thu,cleaning,4,4,True,Lead 1;Tech 02;Tech 05;Tech 07,26.83,False,False,0,0.0
+JD0042,J-1042,2025-09-11,Thu,move_back,3,3,True,Lead 2;Tech 03;Tech 08,26.97,False,False,2,1024.37
+JD0043,J-1043,2025-09-11,Thu,cleaning,3,3,True,Lead 3;Agency 27;Tech 10,26.32,True,True,0,0.0
+JD0044,J-1044,2025-09-11,Thu,mitigation,2,2,False,Tech 01;Tech 06,25.76,False,False,0,0.0
+JD0045,J-1045,2025-09-11,Thu,warehouse,2,2,False,Tech 20;Agency 26,26.71,True,True,0,0.0
+JD0046,J-1046,2025-09-12,Fri,cleaning,4,4,True,Lead 1;Tech 03;Tech 07;Tech 01,35.36,False,False,0,0.0
+JD0047,J-1047,2025-09-12,Fri,cleaning,4,4,True,Lead 2;Tech 10;Tech 05;Tech 06,34.38,False,True,0,0.0
+JD0048,J-1048,2025-09-12,Fri,pack_out,3,3,True,Lead 3;Agency 29;Tech 08,33.94,True,False,0,0.0
+JD0049,J-1049,2025-09-12,Fri,cleaning,2,2,False,Agency 28;Tech 04,22.91,True,False,0,0.0
+JD0050,J-1050,2025-09-12,Fri,mitigation,2,2,False,Tech 20;Agency 30,34.04,True,True,0,0.0
+JD0051,J-1051,2025-09-15,Mon,warehouse,4,4,True,Lead 1;Tech 01;Tech 04;Tech 08,0.0,False,False,0,0.0
+JD0052,J-1052,2025-09-15,Mon,cleaning,4,4,True,Lead 2;Tech 02;Tech 05;Tech 10,0.0,False,True,0,0.0
+JD0053,J-1053,2025-09-15,Mon,delivery,3,3,True,Lead 3;Agency 31;Tech 20,0.0,True,True,0,0.0
+JD0054,J-1054,2025-09-15,Mon,cleaning,2,2,False,Tech 03;Tech 06,0.0,False,False,0,0.0
+JD0055,J-1055,2025-09-15,Mon,cleaning,2,2,False,Tech 07;Tech 14,0.0,False,True,0,0.0
+JD0056,J-1056,2025-09-16,Tue,warehouse,4,4,True,Lead 1;Tech 02;Tech 01;Tech 05,9.68,False,False,0,0.0
+JD0057,J-1057,2025-09-16,Tue,mitigation,4,4,True,Lead 2;Tech 06;Tech 03;Agency 33,9.0,True,False,0,0.0
+JD0058,J-1058,2025-09-16,Tue,cleaning,3,3,True,Lead 3;Agency 32;Tech 20,8.19,True,True,0,0.0
+JD0059,J-1059,2025-09-16,Tue,pack_out,2,2,False,Tech 07;Tech 10,8.93,False,True,0,0.0
+JD0060,J-1060,2025-09-16,Tue,pack_out,2,2,False,Tech 08;Tech 04,8.17,False,False,0,0.0
+JD0061,J-1061,2025-09-17,Wed,move_back,4,4,True,Lead 1;Tech 02;Tech 14;Tech 07,18.27,False,True,0,0.0
+JD0062,J-1062,2025-09-17,Wed,mitigation,4,4,True,Lead 2;Tech 06;Tech 01;Tech 03,18.71,False,False,0,0.0
+JD0063,J-1063,2025-09-17,Wed,warehouse,3,3,True,Lead 3;Tech 10;Tech 04,16.37,False,True,0,0.0
+JD0064,J-1064,2025-09-17,Wed,mitigation,2,2,False,Tech 20;Tech 08,17.17,False,True,0,0.0
+JD0065,J-1065,2025-09-18,Thu,warehouse,4,4,True,Lead 1;Tech 06;Tech 03;Agency 35,26.8,True,False,0,0.0
+JD0066,J-1066,2025-09-18,Thu,move_back,4,4,True,Lead 2;Tech 07;Tech 04;Tech 10,27.38,False,True,0,0.0
+JD0067,J-1067,2025-09-18,Thu,warehouse,3,3,True,Lead 3;Tech 14;Agency 36,24.48,True,True,0,0.0
+JD0068,J-1068,2025-09-18,Thu,delivery,2,2,False,Tech 01;Tech 08,24.59,False,False,0,0.0
+JD0069,J-1069,2025-09-18,Thu,cleaning,2,2,False,Agency 34;Tech 02,23.19,True,False,0,0.0
+JD0070,J-1070,2025-09-18,Thu,mitigation,2,3,False,Tech 05;Tech 20,23.78,False,True,0,0.0
+JD0071,J-1071,2025-09-19,Fri,pack_out,4,4,True,Lead 1;Tech 07;Tech 10;Tech 03,36.99,False,True,0,0.0
+JD0072,J-1072,2025-09-19,Fri,move_back,4,4,True,Lead 2;Tech 06;Agency 37;Agency 39,34.26,True,False,1,135.27
+JD0073,J-1073,2025-09-19,Fri,cleaning,4,4,True,Lead 3;Tech 08;Tech 04;Tech 02,34.71,False,False,0,0.0
+JD0074,J-1074,2025-09-19,Fri,move_back,2,2,False,Tech 14;Tech 20,34.11,False,True,0,0.0
+JD0075,J-1075,2025-09-19,Fri,warehouse,2,3,False,Agency 38;Tech 01,28.25,True,False,0,0.0
+JD0076,J-1076,2025-09-19,Fri,cleaning,2,2,False,Tech 05;Agency 40,26.69,True,False,0,0.0
+JD0077,J-1077,2025-09-22,Mon,mitigation,4,4,True,Lead 2;Tech 07;Agency 42;Agency 43,0.0,True,False,0,0.0
+JD0078,J-1078,2025-09-22,Mon,delivery,4,4,True,Lead 3;Tech 10;Tech 02;Tech 04,0.0,False,True,0,0.0
+JD0079,J-1079,2025-09-22,Mon,pack_out,3,3,False,Tech 20;Tech 01;Agency 41,0.0,True,True,0,0.0
+JD0080,J-1080,2025-09-22,Mon,warehouse,3,3,False,Tech 05;Tech 14;Tech 06,0.0,False,True,0,0.0
+JD0081,J-1081,2025-09-22,Mon,pack_out,2,2,False,Tech 08;Tech 03,0.0,False,False,0,0.0
+JD0082,J-1082,2025-09-23,Tue,mitigation,4,4,True,Lead 1;Tech 10;Agency 46;Tech 04,11.44,True,True,0,0.0
+JD0083,J-1083,2025-09-23,Tue,move_back,4,4,True,Lead 2;Tech 08;Agency 44;Agency 45,9.81,True,False,0,0.0
+JD0084,J-1084,2025-09-23,Tue,mitigation,3,3,True,Lead 3;Tech 14;Tech 01,9.65,False,True,0,0.0
+JD0085,J-1085,2025-09-23,Tue,cleaning,2,2,False,Tech 06;Tech 07,8.43,False,False,0,0.0
+JD0086,J-1086,2025-09-23,Tue,delivery,2,2,False,Tech 02;Tech 03,9.74,False,False,0,0.0
+JD0087,J-1087,2025-09-23,Tue,pack_out,2,2,False,Tech 20;Tech 05,9.67,False,True,0,0.0
+JD0088,J-1088,2025-09-24,Wed,cleaning,4,4,True,Lead 1;Agency 48;Tech 20;Tech 06,17.02,True,True,0,0.0
+JD0089,J-1089,2025-09-24,Wed,move_back,4,4,True,Lead 2;Tech 05;Tech 08;Tech 01,17.51,False,False,0,0.0
+JD0090,J-1090,2025-09-24,Wed,cleaning,3,4,True,Lead 3;Tech 03;Tech 07,17.75,False,False,0,0.0
+JD0091,J-1091,2025-09-24,Wed,cleaning,2,2,False,Agency 47;Tech 14,19.44,True,True,0,0.0
+JD0092,J-1092,2025-09-24,Wed,cleaning,2,2,False,Tech 10;Tech 04,19.82,False,True,0,0.0
+JD0093,J-1093,2025-09-25,Thu,move_back,4,4,True,Lead 1;Agency 51;Agency 49;Tech 10,27.69,True,True,2,1168.49
+JD0094,J-1094,2025-09-25,Thu,mitigation,4,4,True,Lead 2;Tech 06;Tech 04;Tech 14,28.18,False,True,0,0.0
+JD0095,J-1095,2025-09-25,Thu,pack_out,4,5,True,Lead 3;Tech 05;Tech 20;Tech 08,26.22,False,True,0,0.0
+JD0096,J-1096,2025-09-25,Thu,mitigation,2,2,False,Tech 01;Tech 07,27.99,False,False,0,0.0
+JD0097,J-1097,2025-09-25,Thu,mitigation,2,2,False,Tech 03;Agency 50,21.11,True,False,0,0.0
+JD0098,J-1098,2025-09-26,Fri,mitigation,4,5,True,Lead 1;Tech 06;Tech 10;Tech 03,34.9,False,True,0,0.0
+JD0099,J-1099,2025-09-26,Fri,move_back,3,3,True,Lead 2;Tech 14;Tech 05,37.02,False,True,1,213.88
+JD0100,J-1100,2025-09-26,Fri,move_back,3,3,True,Lead 3;Tech 08;Tech 20,35.1,False,True,0,0.0
+JD0101,J-1101,2025-09-26,Fri,warehouse,2,2,False,Tech 01;Tech 02,36.06,False,False,0,0.0
+JD0102,J-1102,2025-09-26,Fri,pack_out,2,2,False,Tech 04;Tech 07,37.31,False,False,0,0.0
+JD0103,J-1103,2025-09-29,Mon,move_back,4,4,True,Lead 1;Tech 05;Tech 08;Agency 53,0.0,True,False,0,0.0
+JD0104,J-1104,2025-09-29,Mon,warehouse,4,4,True,Lead 2;Tech 10;Agency 52;Tech 04,0.0,True,True,0,0.0
+JD0105,J-1105,2025-09-29,Mon,warehouse,4,5,True,Lead 3;Tech 07;Tech 20;Tech 02,0.0,False,True,0,0.0
+JD0106,J-1106,2025-09-29,Mon,cleaning,2,2,False,Tech 01;Tech 06,0.0,False,False,0,0.0
+JD0107,J-1107,2025-09-29,Mon,delivery,2,2,False,Tech 03;Tech 14,0.0,False,True,0,0.0
+JD0108,J-1108,2025-09-30,Tue,mitigation,4,4,True,Lead 1;Tech 02;Tech 07;Agency 55,11.23,True,False,0,0.0
+JD0109,J-1109,2025-09-30,Tue,move_back,4,4,True,Lead 2;Tech 01;Tech 03;Tech 20,8.71,False,True,0,0.0
+JD0110,J-1110,2025-09-30,Tue,mitigation,3,3,True,Lead 3;Tech 10;Tech 08,10.95,False,True,0,0.0
+JD0111,J-1111,2025-09-30,Tue,pack_out,2,2,False,Agency 54;Tech 04,8.81,True,False,0,0.0
+JD0112,J-1112,2025-09-30,Tue,pack_out,2,3,False,Tech 14;Agency 56,9.61,True,True,0,0.0
+JD0113,J-1113,2025-09-30,Tue,warehouse,2,2,False,Tech 06;Tech 05,8.35,False,False,0,0.0
+JD0114,J-1114,2025-10-01,Wed,pack_out,4,4,True,Lead 1;Agency 57;Tech 07;Tech 04,19.42,True,False,0,0.0
+JD0115,J-1115,2025-10-01,Wed,delivery,4,5,True,Lead 2;Tech 03;Tech 08;Tech 14,18.08,False,True,0,0.0
+JD0116,J-1116,2025-10-01,Wed,cleaning,3,3,True,Lead 3;Tech 06;Tech 01,19.3,False,False,0,0.0
+JD0117,J-1117,2025-10-01,Wed,mitigation,2,2,False,Tech 02;Tech 20,17.14,False,True,0,0.0
+JD0118,J-1118,2025-10-01,Wed,mitigation,2,2,False,Tech 05;Tech 10,18.56,False,True,0,0.0
+JD0119,J-1119,2025-10-02,Thu,mitigation,4,4,True,Lead 1;Tech 02;Tech 03;Tech 07,28.89,False,False,0,0.0
+JD0120,J-1120,2025-10-02,Thu,cleaning,4,5,True,Lead 2;Tech 04;Agency 59;Tech 05,27.03,True,False,0,0.0
+JD0121,J-1121,2025-10-02,Thu,mitigation,3,3,True,Lead 3;Agency 58;Tech 20,26.62,True,True,0,0.0
+JD0122,J-1122,2025-10-02,Thu,delivery,2,3,False,Tech 14;Tech 06,27.41,False,True,0,0.0
+JD0123,J-1123,2025-10-02,Thu,pack_out,2,2,False,Tech 08;Tech 01,26.67,False,False,0,0.0
+JD0124,J-1124,2025-10-02,Thu,warehouse,2,2,False,Agency 60;Tech 10,25.93,True,True,0,0.0
+JD0125,J-1125,2025-10-03,Fri,pack_out,4,4,True,Lead 1;Tech 07;Tech 03;Tech 02,35.72,False,False,0,0.0
+JD0126,J-1126,2025-10-03,Fri,pack_out,3,3,True,Lead 2;Tech 20;Tech 05,37.05,False,True,0,0.0
+JD0127,J-1127,2025-10-03,Fri,move_back,3,4,True,Lead 3;Tech 06;Tech 14,36.12,False,True,1,502.07
+JD0128,J-1128,2025-10-03,Fri,warehouse,2,2,False,Tech 10;Tech 01,35.26,False,True,1,1253.88
+JD0129,J-1129,2025-10-03,Fri,warehouse,2,2,False,Tech 04;Tech 08,35.06,False,False,0,0.0
+JD0130,J-1130,2025-10-06,Mon,delivery,4,5,True,Lead 1;Tech 07;Agency 62;Tech 05,0.0,True,False,0,0.0
+JD0131,J-1131,2025-10-06,Mon,warehouse,4,4,True,Lead 2;Tech 15;Tech 03;Tech 08,0.0,False,True,0,0.0
+JD0132,J-1132,2025-10-06,Mon,warehouse,4,4,True,Lead 3;Tech 10;Tech 14;Tech 20,0.0,False,True,0,0.0
+JD0133,J-1133,2025-10-06,Mon,pack_out,2,2,False,Tech 19;Tech 06,0.0,False,True,0,0.0
+JD0134,J-1134,2025-10-06,Mon,delivery,2,2,False,Agency 61;Tech 02,0.0,True,False,0,0.0
+JD0135,J-1135,2025-10-06,Mon,mitigation,2,2,False,Tech 04;Tech 01,0.0,False,False,0,0.0
+JD0136,J-1136,2025-10-07,Tue,move_back,4,4,True,Lead 1;Agency 64;Tech 19;Tech 07,8.83,True,True,0,0.0
+JD0137,J-1137,2025-10-07,Tue,delivery,4,4,True,Lead 2;Agency 65;Tech 01;Tech 05,8.86,True,False,0,0.0
+JD0138,J-1138,2025-10-07,Tue,cleaning,3,3,True,Lead 3;Tech 20;Tech 14,8.23,False,True,0,0.0
+JD0139,J-1139,2025-10-07,Tue,pack_out,2,2,False,Tech 03;Tech 04,10.09,False,False,0,0.0
+JD0140,J-1140,2025-10-07,Tue,warehouse,2,2,False,Agency 63;Tech 02,8.25,True,False,0,0.0
+JD0141,J-1141,2025-10-07,Tue,cleaning,2,2,False,Tech 06;Tech 08,8.84,False,False,0,0.0
+JD0142,J-1142,2025-10-08,Wed,cleaning,4,5,True,Lead 1;Tech 14;Tech 03;Tech 15,19.24,False,True,0,0.0
+JD0143,J-1143,2025-10-08,Wed,delivery,4,4,True,Lead 2;Agency 68;Agency 69;Tech 05,18.05,True,False,0,0.0
+JD0144,J-1144,2025-10-08,Wed,delivery,3,3,True,Lead 3;Tech 06;Tech 20,16.76,False,True,0,0.0
+JD0145,J-1145,2025-10-08,Wed,pack_out,2,2,False,Tech 10;Tech 01,17.62,False,True,0,0.0
+JD0146,J-1146,2025-10-08,Wed,pack_out,2,2,False,Tech 19;Agency 67,16.42,True,True,0,0.0
+JD0147,J-1147,2025-10-08,Wed,warehouse,2,2,False,Agency 66;Tech 08,17.77,True,False,0,0.0
+JD0148,J-1148,2025-10-09,Thu,pack_out,4,4,True,Lead 1;Tech 14;Tech 01;Agency 70,26.0,True,True,0,0.0
+JD0149,J-1149,2025-10-09,Thu,warehouse,4,4,True,Lead 2;Tech 04;Tech 03;Tech 07,27.06,False,False,0,0.0
+JD0150,J-1150,2025-10-09,Thu,move_back,4,4,True,Lead 3;Tech 06;Tech 08;Tech 02,26.56,False,False,0,0.0
+JD0151,J-1151,2025-10-09,Thu,delivery,2,2,False,Tech 19;Tech 10,24.33,False,True,0,0.0
+JD0152,J-1152,2025-10-09,Thu,cleaning,2,2,False,Tech 15;Agency 71,15.75,True,True,0,0.0
+JD0153,J-1153,2025-10-10,Fri,mitigation,4,4,True,Lead 1;Tech 05;Tech 06;Tech 14,38.5,False,True,0,0.0
+JD0154,J-1154,2025-10-10,Fri,pack_out,4,4,True,Lead 2;Tech 15;Tech 03;Tech 02,35.32,False,True,0,0.0
+JD0155,J-1155,2025-10-10,Fri,cleaning,4,4,True,Lead 3;Tech 07;Tech 01;Tech 20,33.57,False,True,0,0.0
+JD0156,J-1156,2025-10-10,Fri,mitigation,2,2,False,Tech 08;Tech 10,34.37,False,True,0,0.0
+JD0157,J-1157,2025-10-10,Fri,cleaning,2,2,False,Agency 72;Tech 04,27.95,True,False,0,0.0
+JD0158,J-1158,2025-10-13,Mon,delivery,4,4,True,Lead 1;Tech 20;Tech 08;Tech 15,0.0,False,True,0,0.0
+JD0159,J-1159,2025-10-13,Mon,move_back,4,4,True,Lead 2;Tech 19;Tech 06;Agency 73,0.0,True,True,0,0.0
+JD0160,J-1160,2025-10-13,Mon,cleaning,4,4,True,Lead 3;Agency 76;Tech 05;Tech 02,0.0,True,False,0,0.0
+JD0161,J-1161,2025-10-13,Mon,pack_out,2,3,False,Tech 14;Agency 75,0.0,True,True,0,0.0
+JD0162,J-1162,2025-10-13,Mon,pack_out,2,2,False,Tech 12;Agency 74,0.0,True,True,0,0.0
+JD0163,J-1163,2025-10-13,Mon,warehouse,2,2,False,Tech 01;Tech 07,0.0,False,False,0,0.0
+JD0164,J-1164,2025-10-13,Mon,cleaning,2,2,False,Tech 04;Tech 03,0.0,False,False,0,0.0
+JD0165,J-1165,2025-10-14,Tue,move_back,4,4,True,Lead 1;Tech 01;Tech 10;Agency 83,8.56,True,True,0,0.0
+JD0166,J-1166,2025-10-14,Tue,mitigation,4,4,True,Lead 2;Agency 77;Tech 05;Agency 81,8.42,True,False,0,0.0
+JD0167,J-1167,2025-10-14,Tue,mitigation,4,4,True,Lead 3;Tech 08;Agency 78;Tech 02,8.99,True,False,0,0.0
+JD0168,J-1168,2025-10-14,Tue,mitigation,2,3,False,Agency 79;Tech 19,9.15,True,True,0,0.0
+JD0169,J-1169,2025-10-14,Tue,cleaning,2,2,False,Agency 80;Tech 15,8.98,True,True,0,0.0
+JD0170,J-1170,2025-10-14,Tue,mitigation,2,2,False,Tech 04;Tech 07,8.11,False,False,0,0.0
+JD0171,J-1171,2025-10-14,Tue,mitigation,2,2,False,Agency 82;Tech 06,8.23,True,False,0,0.0
+JD0172,J-1172,2025-10-15,Wed,pack_out,4,4,True,Lead 1;Tech 06;Tech 08;Agency 85,17.66,True,False,0,0.0
+JD0173,J-1173,2025-10-15,Wed,cleaning,4,4,True,Lead 2;Tech 07;Tech 12;Agency 84,17.07,True,True,0,0.0
+JD0174,J-1174,2025-10-15,Wed,delivery,3,3,True,Lead 3;Tech 14;Tech 10,15.5,False,True,0,0.0
+JD0175,J-1175,2025-10-15,Wed,cleaning,2,2,False,Tech 04;Tech 05,15.57,False,False,0,0.0
+JD0176,J-1176,2025-10-15,Wed,warehouse,2,3,False,Tech 19;Tech 01,17.6,False,True,0,0.0
+JD0177,J-1177,2025-10-15,Wed,delivery,2,2,False,Tech 03;Tech 15,18.71,False,True,0,0.0
+JD0178,J-1178,2025-10-16,Thu,warehouse,4,4,True,Lead 1;Tech 03;Tech 05;Tech 01,25.35,False,False,0,0.0
+JD0179,J-1179,2025-10-16,Thu,cleaning,4,4,True,Lead 2;Tech 12;Tech 10;Tech 08,28.98,False,True,0,0.0
+JD0180,J-1180,2025-10-16,Thu,cleaning,4,4,True,Lead 3;Agency 87;Tech 04;Tech 06,25.07,True,False,0,0.0
+JD0181,J-1181,2025-10-16,Thu,pack_out,3,3,False,Tech 14;Tech 02;Tech 07,23.8,False,True,0,0.0
+JD0182,J-1182,2025-10-16,Thu,cleaning,2,2,False,Tech 15;Agency 88,26.63,True,True,0,0.0
+JD0183,J-1183,2025-10-16,Thu,delivery,2,2,False,Tech 19;Agency 86,25.93,True,True,0,0.0
+JD0184,J-1184,2025-10-17,Fri,cleaning,4,4,True,Lead 1;Tech 06;Tech 15;Tech 14,37.75,False,True,0,0.0
+JD0185,J-1185,2025-10-17,Fri,cleaning,4,5,True,Lead 2;Tech 12;Tech 08;Tech 02,37.11,False,True,0,0.0
+JD0186,J-1186,2025-10-17,Fri,cleaning,4,4,True,Lead 3;Tech 07;Tech 05;Tech 19,33.16,False,True,0,0.0
+JD0187,J-1187,2025-10-17,Fri,move_back,2,2,False,Tech 10;Tech 03,24.74,False,True,1,265.83
+JD0188,J-1188,2025-10-17,Fri,pack_out,2,2,False,Tech 01;Tech 04,32.51,False,False,0,0.0
+JD0189,J-1189,2025-10-20,Mon,mitigation,4,4,True,Lead 1;Tech 19;Tech 18;Tech 12,0.0,False,True,0,0.0
+JD0190,J-1190,2025-10-20,Mon,move_back,4,4,True,Lead 2;Tech 14;Tech 15;Tech 08,0.0,False,True,0,0.0
+JD0191,J-1191,2025-10-20,Mon,move_back,4,4,True,Lead 3;Tech 11;Tech 13;Tech 01,0.0,False,True,0,0.0
+JD0192,J-1192,2025-10-20,Mon,delivery,2,2,False,Tech 09;Tech 06,0.0,False,True,0,0.0
+JD0193,J-1193,2025-10-20,Mon,cleaning,2,3,False,Tech 03;Tech 02,0.0,False,False,0,0.0
+JD0194,J-1194,2025-10-20,Mon,mitigation,2,2,False,Tech 10;Agency 89,0.0,True,True,0,0.0
+JD0195,J-1195,2025-10-20,Mon,delivery,2,2,False,Tech 07;Tech 04,0.0,False,False,0,0.0
+JD0196,J-1196,2025-10-21,Tue,move_back,4,4,True,Lead 1;Tech 02;Tech 09;Tech 08,10.6,False,True,0,0.0
+JD0197,J-1197,2025-10-21,Tue,cleaning,4,4,True,Lead 3;Tech 13;Tech 14;Tech 05,8.36,False,True,0,0.0
+JD0198,J-1198,2025-10-21,Tue,delivery,3,3,False,Tech 07;Tech 19;Tech 04,8.79,False,True,0,0.0
+JD0199,J-1199,2025-10-21,Tue,cleaning,3,3,False,Tech 06;Tech 12;Tech 15,8.7,False,True,0,0.0
+JD0200,J-1200,2025-10-21,Tue,delivery,2,2,False,Tech 01;Tech 18,9.33,False,True,0,0.0
+JD0201,J-1201,2025-10-21,Tue,move_back,2,2,False,Tech 11;Tech 10,7.03,False,True,0,0.0
+JD0202,J-1202,2025-10-22,Wed,cleaning,4,4,True,Lead 1;Tech 04;Tech 02;Tech 05,17.89,False,False,0,0.0
+JD0203,J-1203,2025-10-22,Wed,warehouse,4,5,True,Lead 2;Tech 07;Tech 11;Tech 08,16.13,False,True,0,0.0
+JD0204,J-1204,2025-10-22,Wed,move_back,4,5,True,Lead 3;Tech 01;Tech 13;Tech 06,19.31,False,True,0,0.0
+JD0205,J-1205,2025-10-22,Wed,delivery,3,3,False,Tech 12;Tech 14;Tech 03,16.69,False,True,0,0.0
+JD0206,J-1206,2025-10-22,Wed,warehouse,2,2,False,Tech 19;Tech 18,17.82,False,True,0,0.0
+JD0207,J-1207,2025-10-22,Wed,pack_out,2,2,False,Tech 09;Tech 15,18.2,False,True,0,0.0
+JD0208,J-1208,2025-10-23,Thu,mitigation,4,4,True,Lead 1;Tech 05;Tech 02;Tech 12,25.38,False,True,0,0.0
+JD0209,J-1209,2025-10-23,Thu,move_back,4,4,True,Lead 2;Agency 90;Tech 04;Tech 15,24.9,True,True,2,974.98
+JD0210,J-1210,2025-10-23,Thu,move_back,4,4,True,Lead 3;Tech 19;Tech 01;Tech 03,28.35,False,True,0,0.0
+JD0211,J-1211,2025-10-23,Thu,warehouse,2,3,False,Tech 07;Tech 09,26.27,False,True,0,0.0
+JD0212,J-1212,2025-10-23,Thu,warehouse,2,2,False,Tech 11;Tech 08,23.47,False,True,0,0.0
+JD0213,J-1213,2025-10-23,Thu,warehouse,2,2,False,Tech 13;Tech 06,25.09,False,True,0,0.0
+JD0214,J-1214,2025-10-23,Thu,delivery,2,2,False,Tech 18;Tech 14,27.51,False,True,0,0.0
+JD0215,J-1215,2025-10-24,Fri,pack_out,4,4,True,Lead 1;Tech 01;Tech 09;Tech 15,35.61,False,True,0,0.0
+JD0216,J-1216,2025-10-24,Fri,delivery,4,4,True,Lead 2;Tech 05;Agency 92;Tech 04,33.02,True,False,0,0.0
+JD0217,J-1217,2025-10-24,Fri,warehouse,4,4,True,Lead 3;Tech 08;Tech 03;Tech 11,34.16,False,True,0,0.0
+JD0218,J-1218,2025-10-24,Fri,cleaning,3,4,False,Agency 91;Tech 12;Tech 02,34.7,True,True,0,0.0
+JD0219,J-1219,2025-10-24,Fri,warehouse,2,2,False,Tech 19;Tech 06,33.46,False,True,0,0.0
+JD0220,J-1220,2025-10-24,Fri,mitigation,2,2,False,Tech 18;Tech 07,36.81,False,True,0,0.0
+JD0221,J-1221,2025-10-27,Mon,cleaning,4,4,True,Lead 1;Tech 16;Tech 15;Tech 04,0.0,False,True,0,0.0
+JD0222,J-1222,2025-10-27,Mon,warehouse,4,4,True,Lead 2;Tech 02;Tech 13;Tech 08,0.0,False,True,0,0.0
+JD0223,J-1223,2025-10-27,Mon,warehouse,4,4,True,Lead 3;Tech 03;Tech 07;Tech 18,0.0,False,True,0,0.0
+JD0224,J-1224,2025-10-27,Mon,cleaning,3,3,False,Tech 05;Tech 11;Tech 09,0.0,False,True,0,0.0
+JD0225,J-1225,2025-10-27,Mon,delivery,2,2,False,Tech 12;Tech 01,0.0,False,True,0,0.0
+JD0226,J-1226,2025-10-27,Mon,cleaning,2,2,False,Tech 06;Agency 93,0.0,True,False,0,0.0
+JD0227,J-1227,2025-10-28,Tue,move_back,4,4,True,Lead 1;Tech 19;Tech 12;Tech 05,9.36,False,True,0,0.0
+JD0228,J-1228,2025-10-28,Tue,move_back,4,5,True,Lead 2;Tech 08;Tech 09;Tech 16,9.58,False,True,0,0.0
+JD0229,J-1229,2025-10-28,Tue,cleaning,4,4,True,Lead 3;Tech 13;Tech 11;Tech 07,10.02,False,True,0,0.0
+JD0230,J-1230,2025-10-28,Tue,delivery,3,3,False,Tech 18;Tech 02;Tech 15,9.15,False,True,0,0.0
+JD0231,J-1231,2025-10-28,Tue,cleaning,2,2,False,Tech 01;Tech 06,7.89,False,False,0,0.0
+JD0232,J-1232,2025-10-28,Tue,mitigation,2,2,False,Tech 04;Tech 03,8.46,False,False,0,0.0
+JD0233,J-1233,2025-10-29,Wed,mitigation,4,5,True,Lead 1;Tech 11;Tech 12;Tech 16,18.42,False,True,0,0.0
+JD0234,J-1234,2025-10-29,Wed,delivery,4,4,True,Lead 2;Tech 06;Tech 18;Tech 13,18.67,False,True,0,0.0
+JD0235,J-1235,2025-10-29,Wed,warehouse,4,4,True,Lead 3;Tech 05;Tech 08;Tech 03,17.76,False,False,0,0.0
+JD0236,J-1236,2025-10-29,Wed,move_back,3,3,False,Tech 01;Agency 94;Tech 04,17.31,True,False,0,0.0
+JD0237,J-1237,2025-10-29,Wed,move_back,2,2,False,Tech 09;Tech 19,17.48,False,True,2,756.28
+JD0238,J-1238,2025-10-29,Wed,pack_out,2,2,False,Tech 15;Tech 07,17.73,False,True,0,0.0
+JD0239,J-1239,2025-10-30,Thu,cleaning,4,4,True,Lead 1;Tech 07;Tech 16;Tech 19,27.13,False,True,0,0.0
+JD0240,J-1240,2025-10-30,Thu,delivery,4,4,True,Lead 2;Agency 95;Tech 02;Tech 05,26.42,True,False,0,0.0
+JD0241,J-1241,2025-10-30,Thu,move_back,4,4,True,Lead 3;Tech 01;Tech 15;Tech 11,26.28,False,True,0,0.0
+JD0242,J-1242,2025-10-30,Thu,cleaning,3,3,False,Tech 13;Tech 06;Tech 12,23.54,False,True,0,0.0
+JD0243,J-1243,2025-10-30,Thu,mitigation,2,2,False,Tech 18;Tech 03,27.71,False,True,0,0.0
+JD0244,J-1244,2025-10-30,Thu,warehouse,2,2,False,Tech 08;Tech 04,25.4,False,False,0,0.0
+JD0245,J-1245,2025-10-31,Fri,cleaning,4,4,True,Lead 1;Tech 18;Tech 05;Tech 13,36.46,False,True,0,0.0
+JD0246,J-1246,2025-10-31,Fri,mitigation,4,4,True,Lead 2;Tech 09;Tech 03;Tech 16,34.73,False,True,0,0.0
+JD0247,J-1247,2025-10-31,Fri,delivery,4,4,True,Lead 3;Tech 02;Tech 04;Tech 12,35.24,False,True,0,0.0
+JD0248,J-1248,2025-10-31,Fri,mitigation,3,3,False,Tech 07;Agency 97;Tech 01,36.22,True,False,0,0.0
+JD0249,J-1249,2025-10-31,Fri,warehouse,2,2,False,Tech 11;Tech 15,35.2,False,True,0,0.0
+JD0250,J-1250,2025-10-31,Fri,delivery,2,2,False,Tech 08;Tech 19,32.57,False,True,0,0.0
+JD0251,J-1251,2025-10-31,Fri,pack_out,2,2,False,Agency 96;Tech 06,31.71,True,False,0,0.0
+JD0252,J-1252,2025-11-03,Mon,move_back,4,4,True,Lead 1;Tech 19;Agency 99;Tech 07,0.0,True,True,2,634.63
+JD0253,J-1253,2025-11-03,Mon,mitigation,4,4,True,Lead 2;Tech 04;Tech 16;Tech 01,0.0,False,True,0,0.0
+JD0254,J-1254,2025-11-03,Mon,pack_out,3,3,True,Lead 3;Tech 05;Agency 98,0.0,True,False,0,0.0
+JD0255,J-1255,2025-11-03,Mon,mitigation,2,2,False,Tech 11;Tech 12,0.0,False,True,0,0.0
+JD0256,J-1256,2025-11-03,Mon,delivery,2,2,False,Tech 15;Tech 08,0.0,False,True,0,0.0
+JD0257,J-1257,2025-11-03,Mon,pack_out,2,3,False,Agency 100;Tech 09,0.0,True,True,0,0.0
+JD0258,J-1258,2025-11-04,Tue,move_back,4,4,True,Lead 1;Tech 11;Tech 07;Tech 18,9.12,False,True,0,0.0
+JD0259,J-1259,2025-11-04,Tue,pack_out,4,4,True,Lead 2;Tech 06;Tech 08;Tech 03,11.01,False,False,0,0.0
+JD0260,J-1260,2025-11-04,Tue,delivery,3,4,True,Lead 3;Tech 12;Tech 01,9.68,False,True,0,0.0
+JD0261,J-1261,2025-11-04,Tue,cleaning,2,2,False,Agency 101;Tech 19,7.48,True,True,0,0.0
+JD0262,J-1262,2025-11-04,Tue,cleaning,2,2,False,Tech 04;Tech 09,8.69,False,True,0,0.0
+JD0263,J-1263,2025-11-04,Tue,delivery,2,2,False,Tech 05;Tech 02,6.44,False,False,0,0.0
+JD0264,J-1264,2025-11-05,Wed,pack_out,4,4,True,Lead 1;Tech 01;Tech 07;Tech 19,21.05,False,True,0,0.0
+JD0265,J-1265,2025-11-05,Wed,cleaning,4,4,True,Lead 2;Tech 03;Tech 06;Tech 18,17.17,False,True,0,0.0
+JD0266,J-1266,2025-11-05,Wed,mitigation,3,3,True,Lead 3;Tech 05;Tech 08,19.34,False,False,0,0.0
+JD0267,J-1267,2025-11-05,Wed,mitigation,2,2,False,Tech 15;Tech 09,17.68,False,True,0,0.0
+JD0268,J-1268,2025-11-05,Wed,delivery,2,2,False,Tech 04;Tech 12,17.94,False,True,0,0.0
+JD0269,J-1269,2025-11-05,Wed,mitigation,2,2,False,Tech 16;Tech 02,8.24,False,True,0,0.0
+JD0270,J-1270,2025-11-06,Thu,pack_out,4,4,True,Lead 1;Tech 19;Tech 06;Tech 08,31.41,False,True,0,0.0
+JD0271,J-1271,2025-11-06,Thu,delivery,4,4,True,Lead 2;Tech 04;Tech 02;Tech 07,26.27,False,False,0,0.0
+JD0272,J-1272,2025-11-06,Thu,cleaning,3,4,True,Lead 3;Tech 18;Tech 09,26.27,False,True,0,0.0
+JD0273,J-1273,2025-11-06,Thu,pack_out,2,2,False,Tech 05;Tech 01,24.1,False,False,0,0.0
+JD0274,J-1274,2025-11-06,Thu,mitigation,2,2,False,Tech 15;Tech 11,16.03,False,True,0,0.0
+JD0275,J-1275,2025-11-06,Thu,pack_out,2,2,False,Tech 12;Tech 16,26.42,False,True,0,0.0
+JD0276,J-1276,2025-11-07,Fri,warehouse,4,5,True,Lead 1;Tech 09;Tech 02;Tech 12,41.31,False,True,0,0.0
+JD0277,J-1277,2025-11-07,Fri,delivery,4,4,True,Lead 2;Tech 16;Tech 08;Tech 19,36.68,False,True,0,0.0
+JD0278,J-1278,2025-11-07,Fri,cleaning,4,4,True,Lead 3;Tech 03;Tech 06;Tech 18,32.66,False,True,0,0.0
+JD0279,J-1279,2025-11-07,Fri,mitigation,3,3,False,Tech 15;Tech 04;Tech 05,34.17,False,True,0,0.0
+JD0280,J-1280,2025-11-07,Fri,mitigation,2,2,False,Agency 102;Tech 07,28.66,True,False,0,0.0
+JD0281,J-1281,2025-11-07,Fri,pack_out,2,2,False,Tech 11;Tech 01,31.04,False,True,0,0.0
+JD0282,J-1282,2025-11-10,Mon,pack_out,4,4,True,Lead 1;Tech 04;Tech 08;Tech 02,0.0,False,False,0,0.0
+JD0283,J-1283,2025-11-10,Mon,mitigation,4,4,True,Lead 3;Tech 18;Tech 03;Tech 01,0.0,False,True,0,0.0
+JD0284,J-1284,2025-11-10,Mon,warehouse,3,3,False,Tech 12;Tech 19;Tech 07,0.0,False,True,0,0.0
+JD0285,J-1285,2025-11-10,Mon,cleaning,2,2,False,Tech 17;Tech 15,0.0,False,True,0,0.0
+JD0286,J-1286,2025-11-11,Tue,warehouse,4,4,True,Lead 1;Tech 12;Tech 07;Tech 09,7.79,False,True,0,0.0
+JD0287,J-1287,2025-11-11,Tue,move_back,4,4,True,Lead 2;Tech 06;Tech 15;Tech 04,9.7,False,True,1,197.36
+JD0288,J-1288,2025-11-11,Tue,cleaning,4,5,True,Lead 3;Tech 05;Tech 08;Tech 18,8.27,False,True,0,0.0
+JD0289,J-1289,2025-11-11,Tue,move_back,2,2,False,Tech 01;Tech 16,9.22,False,True,0,0.0
+JD0290,J-1290,2025-11-11,Tue,pack_out,2,2,False,Tech 19;Tech 03,9.35,False,True,0,0.0
+JD0291,J-1291,2025-11-11,Tue,pack_out,2,3,False,Tech 17;Tech 02,9.45,False,True,0,0.0
+JD0292,J-1292,2025-11-12,Wed,warehouse,4,5,True,Lead 2;Tech 04;Tech 19;Tech 07,17.72,False,True,0,0.0
+JD0293,J-1293,2025-11-12,Wed,warehouse,4,4,True,Lead 3;Tech 06;Tech 17;Tech 09,17.73,False,True,0,0.0
+JD0294,J-1294,2025-11-12,Wed,delivery,3,3,False,Tech 15;Tech 01;Tech 02,18.32,False,True,0,0.0
+JD0295,J-1295,2025-11-12,Wed,warehouse,2,2,False,Tech 16;Tech 05,7.64,False,True,0,0.0
+JD0296,J-1296,2025-11-12,Wed,warehouse,2,2,False,Tech 08;Tech 12,17.33,False,True,0,0.0
+JD0297,J-1297,2025-11-12,Wed,cleaning,2,2,False,Tech 03;Tech 18,19.11,False,True,0,0.0
+JD0298,J-1298,2025-11-13,Thu,delivery,4,4,True,Lead 1;Tech 02;Tech 07;Agency 104,25.31,True,False,0,0.0
+JD0299,J-1299,2025-11-13,Thu,mitigation,4,4,True,Lead 2;Tech 08;Tech 05;Tech 12,25.62,False,True,0,0.0
+JD0300,J-1300,2025-11-13,Thu,pack_out,4,5,True,Lead 3;Tech 01;Tech 18;Tech 04,27.27,False,True,0,0.0
+JD0301,J-1301,2025-11-13,Thu,pack_out,3,4,False,Agency 103;Tech 15;Tech 17,27.6,True,True,0,0.0
+JD0302,J-1302,2025-11-13,Thu,cleaning,2,2,False,Tech 19;Tech 06,25.5,False,True,0,0.0
+JD0303,J-1303,2025-11-13,Thu,delivery,2,2,False,Tech 16;Tech 03,25.75,False,True,0,0.0
+JD0304,J-1304,2025-11-14,Fri,warehouse,4,4,True,Lead 1;Tech 18;Tech 16;Agency 106,35.82,True,True,0,0.0
+JD0305,J-1305,2025-11-14,Fri,mitigation,4,4,True,Lead 2;Tech 12;Tech 02;Tech 07,33.66,False,True,0,0.0
+JD0306,J-1306,2025-11-14,Fri,move_back,4,4,True,Lead 3;Tech 03;Tech 08;Tech 19,36.05,False,True,0,0.0
+JD0307,J-1307,2025-11-14,Fri,cleaning,3,3,False,Tech 17;Tech 04;Tech 05,35.36,False,True,0,0.0
+JD0308,J-1308,2025-11-14,Fri,mitigation,2,2,False,Tech 06;Tech 01,33.61,False,False,0,0.0
+JD0309,J-1309,2025-11-14,Fri,delivery,2,2,False,Agency 105;Tech 15,37.17,True,True,0,0.0
+JD0310,J-1310,2025-11-17,Mon,mitigation,4,4,True,Lead 1;Tech 05;Tech 18;Tech 12,0.0,False,True,0,0.0
+JD0311,J-1311,2025-11-17,Mon,mitigation,4,4,True,Lead 2;Tech 16;Tech 08;Tech 15,0.0,False,True,0,0.0
+JD0312,J-1312,2025-11-17,Mon,cleaning,3,3,True,Lead 3;Tech 01;Tech 03,0.0,False,False,0,0.0
+JD0313,J-1313,2025-11-17,Mon,move_back,2,3,False,Tech 04;Tech 17,0.0,False,True,0,0.0
+JD0314,J-1314,2025-11-17,Mon,warehouse,2,2,False,Tech 06;Tech 19,0.0,False,True,0,0.0
+JD0315,J-1315,2025-11-17,Mon,pack_out,2,2,False,Tech 02;Tech 07,0.0,False,False,0,0.0
+JD0316,J-1316,2025-11-18,Tue,move_back,4,4,True,Lead 1;Tech 12;Tech 17;Tech 15,9.25,False,True,0,0.0
+JD0317,J-1317,2025-11-18,Tue,pack_out,4,4,True,Lead 2;Agency 107;Tech 04;Tech 03,9.2,True,False,0,0.0
+JD0318,J-1318,2025-11-18,Tue,move_back,4,5,True,Lead 3;Tech 07;Tech 16;Agency 108,11.4,True,True,0,0.0
+JD0319,J-1319,2025-11-18,Tue,delivery,3,3,False,Tech 06;Tech 01;Tech 19,9.46,False,True,0,0.0
+JD0320,J-1320,2025-11-18,Tue,move_back,2,2,False,Tech 02;Tech 08,7.8,False,False,0,0.0
+JD0321,J-1321,2025-11-18,Tue,cleaning,2,2,False,Tech 05;Tech 18,8.34,False,True,0,0.0
+JD0322,J-1322,2025-11-19,Wed,move_back,4,4,True,Lead 1;Tech 12;Tech 04;Tech 02,18.44,False,True,0,0.0
+JD0323,J-1323,2025-11-19,Wed,move_back,4,4,True,Lead 2;Tech 03;Tech 19;Tech 16,20.16,False,True,0,0.0
+JD0324,J-1324,2025-11-19,Wed,cleaning,4,4,True,Lead 3;Agency 109;Tech 18;Tech 15,18.31,True,True,0,0.0
+JD0325,J-1325,2025-11-19,Wed,warehouse,2,2,False,Tech 08;Tech 17,17.19,False,True,0,0.0
+JD0326,J-1326,2025-11-19,Wed,pack_out,2,2,False,Tech 06;Tech 01,17.65,False,False,0,0.0
+JD0327,J-1327,2025-11-19,Wed,mitigation,2,2,False,Tech 05;Tech 07,18.45,False,False,0,0.0
+JD0328,J-1328,2025-11-20,Thu,move_back,4,4,True,Lead 1;Tech 07;Tech 05;Agency 110,27.65,True,False,1,197.4
+JD0329,J-1329,2025-11-20,Thu,delivery,4,4,True,Lead 2;Tech 18;Agency 111;Tech 02,27.6,True,True,0,0.0
+JD0330,J-1330,2025-11-20,Thu,cleaning,3,3,True,Lead 3;Tech 08;Tech 01,25.84,False,False,0,0.0
+JD0331,J-1331,2025-11-20,Thu,delivery,2,2,False,Tech 19;Tech 03,29.43,False,True,0,0.0
+JD0332,J-1332,2025-11-20,Thu,cleaning,2,2,False,Tech 16;Tech 12,30.1,False,True,0,0.0
+JD0333,J-1333,2025-11-20,Thu,mitigation,2,3,False,Tech 04;Tech 17,25.09,False,True,0,0.0
+JD0334,J-1334,2025-11-21,Fri,move_back,4,4,True,Lead 1;Tech 01;Tech 05;Tech 08,35.12,False,False,0,0.0
+JD0335,J-1335,2025-11-21,Fri,cleaning,4,4,True,Lead 2;Tech 07;Tech 18;Tech 19,37.86,False,True,0,0.0
+JD0336,J-1336,2025-11-21,Fri,move_back,4,5,True,Lead 3;Tech 17;Tech 06;Tech 15,33.06,False,True,1,3317.85
+JD0337,J-1337,2025-11-21,Fri,pack_out,2,2,False,Tech 04;Tech 03,36.9,False,False,0,0.0
+JD0338,J-1338,2025-11-21,Fri,mitigation,2,2,False,Tech 02;Agency 112,33.26,True,False,0,0.0
+JD0339,J-1339,2025-11-21,Fri,mitigation,2,2,False,Tech 12;Tech 16,37.51,False,True,0,0.0
+JD0340,J-1340,2025-11-24,Mon,move_back,4,4,True,Lead 1;Tech 01;Tech 18;Tech 02,0.0,False,True,0,0.0
+JD0341,J-1341,2025-11-24,Mon,mitigation,4,4,True,Lead 2;Tech 19;Tech 07;Tech 04,0.0,False,True,0,0.0
+JD0342,J-1342,2025-11-24,Mon,pack_out,4,4,True,Lead 3;Tech 08;Tech 17;Agency 114,0.0,True,True,0,0.0
+JD0343,J-1343,2025-11-24,Mon,cleaning,3,3,False,Tech 03;Agency 113;Tech 06,0.0,True,False,0,0.0
+JD0344,J-1344,2025-11-24,Mon,mitigation,2,2,False,Tech 05;Tech 15,0.0,False,True,0,0.0
+JD0345,J-1345,2025-11-24,Mon,cleaning,2,2,False,Tech 16;Tech 12,0.0,False,True,0,0.0
+JD0346,J-1346,2025-11-25,Tue,warehouse,4,4,True,Lead 1;Agency 116;Tech 06;Tech 15,9.46,True,True,0,0.0
+JD0347,J-1347,2025-11-25,Tue,pack_out,4,4,True,Lead 2;Tech 01;Tech 07;Tech 16,8.88,False,True,0,0.0
+JD0348,J-1348,2025-11-25,Tue,mitigation,4,5,True,Lead 3;Tech 04;Tech 17;Tech 03,10.37,False,True,0,0.0
+JD0349,J-1349,2025-11-25,Tue,mitigation,3,3,False,Tech 18;Tech 08;Tech 12,8.58,False,True,0,0.0
+JD0350,J-1350,2025-11-25,Tue,pack_out,2,2,False,Tech 19;Agency 115,7.34,True,True,0,0.0
+JD0351,J-1351,2025-11-25,Tue,pack_out,2,2,False,Tech 05;Tech 02,7.81,False,False,0,0.0
+JD0352,J-1352,2025-11-26,Wed,pack_out,4,4,True,Lead 1;Tech 17;Tech 05;Tech 15,17.62,False,True,0,0.0
+JD0353,J-1353,2025-11-26,Wed,cleaning,4,4,True,Lead 2;Tech 06;Tech 03;Tech 16,17.87,False,True,0,0.0
+JD0354,J-1354,2025-11-26,Wed,pack_out,4,4,True,Lead 3;Tech 02;Tech 08;Tech 04,19.3,False,False,0,0.0
+JD0355,J-1355,2025-11-26,Wed,cleaning,2,2,False,Agency 117;Tech 07,14.2,True,False,0,0.0
+JD0356,J-1356,2025-11-26,Wed,delivery,2,2,False,Tech 01;Tech 19,17.55,False,True,0,0.0
+JD0357,J-1357,2025-11-27,Thu,warehouse,4,4,True,Lead 1;Tech 03;Tech 06;Tech 07,26.35,False,False,0,0.0
+JD0358,J-1358,2025-11-27,Thu,mitigation,4,4,True,Lead 2;Agency 118;Tech 15;Tech 16,26.49,True,True,0,0.0
+JD0359,J-1359,2025-11-27,Thu,pack_out,4,4,True,Lead 3;Tech 12;Tech 02;Tech 04,28.59,False,True,0,0.0
+JD0360,J-1360,2025-11-27,Thu,delivery,2,2,False,Tech 18;Tech 19,26.37,False,True,0,0.0
+JD0361,J-1361,2025-11-27,Thu,mitigation,2,2,False,Tech 08;Tech 17,25.94,False,True,0,0.0
+JD0362,J-1362,2025-11-27,Thu,cleaning,2,3,False,Tech 05;Tech 01,24.19,False,False,0,0.0
+JD0363,J-1363,2025-11-28,Fri,mitigation,4,4,True,Lead 1;Tech 01;Tech 12;Agency 119,33.35,True,True,0,0.0
+JD0364,J-1364,2025-11-28,Fri,warehouse,4,4,True,Lead 2;Tech 06;Tech 15;Tech 18,34.55,False,True,0,0.0
+JD0365,J-1365,2025-11-28,Fri,delivery,3,3,True,Lead 3;Tech 02;Tech 07,36.79,False,False,0,0.0
+JD0366,J-1366,2025-11-28,Fri,warehouse,2,2,False,Tech 16;Tech 03,35.05,False,True,0,0.0
+JD0367,J-1367,2025-11-28,Fri,warehouse,2,2,False,Tech 05;Tech 17,32.21,False,True,0,0.0
+JD0368,J-1368,2025-11-28,Fri,cleaning,2,2,False,Tech 08;Tech 04,37.05,False,False,0,0.0

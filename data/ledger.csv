@@ -1,0 +1,130 @@
+date,type,category,vendor,amount,recurring
+2025-09-01,Bill,Vehicle maintenance,Repair shops,585.57,True
+2025-09-01,Bill,Dumpsters,Dumpster hauler,450.44,True
+2025-09-03,Bill,Packing supplies,Packaging supplier,842.38,True
+2025-09-03,Bill,Utilities,Utilities,797.71,True
+2025-09-04,Bill,Other operating,Various,541.47,True
+2025-09-05,Bill,Fuel,Fuel supplier,1116.78,True
+2025-09-05,Bill,Dumpsters,Dumpster hauler,346.09,True
+2025-09-06,Bill,Software & phones,Software vendors,1357.98,True
+2025-09-09,Bill,Other operating,Various,522.12,True
+2025-09-09,Bill,Dumpsters,Dumpster hauler,447.76,True
+2025-09-10,Payroll,Wages,Employees,11284.31,True
+2025-09-10,Payroll,Employer payroll taxes,Tax agencies,914.03,True
+2025-09-12,Bill,Temp agency labor,Staffing agency,2150.4,True
+2025-09-13,Bill,Packing supplies,Packaging supplier,837.38,True
+2025-09-13,Bill,Fuel,Fuel supplier,1085.91,True
+2025-09-14,Bill,Vehicle maintenance,Repair shops,544.05,True
+2025-09-14,Bill,Equipment & tools,Equipment vendors,1081.86,True
+2025-09-16,Bill,Equipment & tools,Equipment vendors,1006.99,True
+2025-09-16,Bill,Dumpsters,Dumpster hauler,398.53,True
+2025-09-17,Bill,Rent,Landlord,6682.47,True
+2025-09-17,Payroll,Wages,Employees,12301.81,True
+2025-09-17,Payroll,Employer payroll taxes,Tax agencies,996.45,True
+2025-09-18,Bill,Fuel,Fuel supplier,1015.65,True
+2025-09-18,Bill,Dumpsters,Dumpster hauler,346.98,True
+2025-09-19,Bill,Temp agency labor,Staffing agency,2329.6,True
+2025-09-20,Bill,Other operating,Various,458.25,True
+2025-09-21,Bill,Packing supplies,Packaging supplier,854.13,True
+2025-09-22,Bill,Insurance,Insurance carriers,3463.71,True
+2025-09-22,Bill,Dumpsters,Dumpster hauler,352.97,True
+2025-09-23,Bill,Fuel,Fuel supplier,1100.52,True
+2025-09-23,Bill,Packing supplies,Packaging supplier,767.3,True
+2025-09-24,Payroll,Employer payroll taxes,Tax agencies,1051.88,True
+2025-09-24,Payroll,Wages,Employees,12986.21,True
+2025-09-24,Bill,Vehicle maintenance,Repair shops,695.17,True
+2025-09-26,Bill,Dumpsters,Dumpster hauler,408.54,True
+2025-09-26,Bill,Other operating,Various,539.33,True
+2025-09-26,Bill,Temp agency labor,Staffing agency,2060.8,True
+2025-09-27,Bill,Building repair,HVAC repair,8900.0,False
+2025-09-29,Bill,Packing supplies,Packaging supplier,834.05,True
+2025-10-01,Bill,Dumpsters,Dumpster hauler,453.75,True
+2025-10-01,Payroll,Wages,Employees,12895.13,True
+2025-10-01,Payroll,Employer payroll taxes,Tax agencies,1044.51,True
+2025-10-02,Bill,Other operating,Various,443.62,True
+2025-10-02,Bill,Fuel,Fuel supplier,1090.85,True
+2025-10-03,Bill,Temp agency labor,Staffing agency,1971.2,True
+2025-10-07,Bill,Dumpsters,Dumpster hauler,346.43,True
+2025-10-07,Bill,Other operating,Various,531.12,True
+2025-10-07,Bill,Fuel,Fuel supplier,963.23,True
+2025-10-08,Payroll,Employer payroll taxes,Tax agencies,1109.0,True
+2025-10-08,Payroll,Wages,Employees,13691.36,True
+2025-10-09,Bill,Equipment & tools,Equipment vendors,1256.12,True
+2025-10-09,Bill,Vehicle maintenance,Repair shops,634.03,True
+2025-10-10,Bill,Temp agency labor,Staffing agency,1881.6,True
+2025-10-10,Bill,Packing supplies,Packaging supplier,697.85,True
+2025-10-10,Bill,Dumpsters,Dumpster hauler,442.75,True
+2025-10-14,Bill,Other operating,Various,448.48,True
+2025-10-14,Bill,Consulting,Consulting engagement,24000.0,False
+2025-10-15,Bill,Dumpsters,Dumpster hauler,353.65,True
+2025-10-15,Bill,Packing supplies,Packaging supplier,700.84,True
+2025-10-15,Payroll,Employer payroll taxes,Tax agencies,1077.61,True
+2025-10-15,Payroll,Wages,Employees,13303.88,True
+2025-10-16,Bill,Dumpsters,Dumpster hauler,337.08,True
+2025-10-17,Bill,Temp agency labor,Staffing agency,1702.4,True
+2025-10-19,Bill,Fuel,Fuel supplier,983.38,True
+2025-10-19,Bill,Vehicle maintenance,Repair shops,719.53,True
+2025-10-20,Bill,Fuel,Fuel supplier,1097.41,True
+2025-10-21,Bill,Insurance,Insurance carriers,3959.87,True
+2025-10-22,Payroll,Wages,Employees,13776.77,True
+2025-10-22,Payroll,Employer payroll taxes,Tax agencies,1115.92,True
+2025-10-23,Bill,Other operating,Various,484.38,True
+2025-10-24,Bill,Equipment & tools,Equipment vendors,1076.91,True
+2025-10-24,Bill,Dumpsters,Dumpster hauler,449.36,True
+2025-10-24,Bill,Temp agency labor,Staffing agency,1568.0,True
+2025-10-24,Bill,Packing supplies,Packaging supplier,827.05,True
+2025-10-25,Bill,Utilities,Utilities,1003.65,True
+2025-10-26,Bill,Rent,Landlord,7034.04,True
+2025-10-27,Bill,Software & phones,Software vendors,1493.02,True
+2025-10-27,Bill,Packing supplies,Packaging supplier,700.67,True
+2025-10-27,Bill,Dumpsters,Dumpster hauler,450.2,True
+2025-10-29,Bill,Other operating,Various,451.1,True
+2025-10-29,Bill,Vehicle maintenance,Repair shops,608.27,True
+2025-10-29,Payroll,Wages,Employees,15655.88,True
+2025-10-29,Payroll,Employer payroll taxes,Tax agencies,1268.13,True
+2025-10-30,Bill,Fuel,Fuel supplier,1017.13,True
+2025-10-30,Bill,Dumpsters,Dumpster hauler,373.71,True
+2025-10-31,Bill,Temp agency labor,Staffing agency,1433.6,True
+2025-11-01,Bill,Equipment & tools,Equipment vendors,1024.73,True
+2025-11-02,Bill,Dumpsters,Dumpster hauler,385.19,True
+2025-11-05,Bill,Insurance,Insurance carriers,4408.81,True
+2025-11-05,Payroll,Wages,Employees,16282.08,True
+2025-11-05,Payroll,Employer payroll taxes,Tax agencies,1318.85,True
+2025-11-05,Bill,Packing supplies,Packaging supplier,686.69,True
+2025-11-06,Bill,Other operating,Various,514.23,True
+2025-11-07,Bill,Fuel,Fuel supplier,1012.06,True
+2025-11-07,Bill,Temp agency labor,Staffing agency,1299.2,True
+2025-11-09,Bill,Dumpsters,Dumpster hauler,453.21,True
+2025-11-10,Bill,Other operating,Various,562.27,True
+2025-11-11,Bill,Legal,Collections attorney,5800.0,False
+2025-11-12,Bill,Packing supplies,Packaging supplier,822.59,True
+2025-11-12,Bill,Vehicle maintenance,Repair shops,703.59,True
+2025-11-12,Payroll,Wages,Employees,14775.93,True
+2025-11-12,Payroll,Employer payroll taxes,Tax agencies,1196.85,True
+2025-11-13,Bill,Dumpsters,Dumpster hauler,352.7,True
+2025-11-13,Bill,Fuel,Fuel supplier,909.12,True
+2025-11-14,Bill,Temp agency labor,Staffing agency,1254.4,True
+2025-11-16,Bill,Utilities,Utilities,976.0,True
+2025-11-17,Bill,Packing supplies,Packaging supplier,779.31,True
+2025-11-18,Bill,Other operating,Various,565.35,True
+2025-11-18,Bill,Dumpsters,Dumpster hauler,353.47,True
+2025-11-18,Bill,Fuel,Fuel supplier,882.38,True
+2025-11-19,Payroll,Employer payroll taxes,Tax agencies,1197.99,True
+2025-11-19,Bill,Equipment & tools,Equipment vendors,1190.29,True
+2025-11-19,Payroll,Wages,Employees,14789.97,True
+2025-11-21,Bill,Temp agency labor,Staffing agency,1164.8,True
+2025-11-21,Bill,Dumpsters,Dumpster hauler,350.33,True
+2025-11-23,Bill,Dumpsters,Dumpster hauler,365.77,True
+2025-11-24,Bill,Other operating,Various,551.73,True
+2025-11-24,Bill,Fuel,Fuel supplier,986.25,True
+2025-11-25,Bill,Rent,Landlord,7261.01,True
+2025-11-25,Bill,Software & phones,Software vendors,1328.06,True
+2025-11-26,Payroll,Employer payroll taxes,Tax agencies,1241.85,True
+2025-11-26,Payroll,Wages,Employees,15331.46,True
+2025-11-27,Bill,Vehicle maintenance,Repair shops,599.58,True
+2025-11-27,Bill,Dumpsters,Dumpster hauler,344.28,True
+2025-11-28,Bill,Temp agency labor,Staffing agency,1120.0,True
+2025-11-30,Bill,Packing supplies,Packaging supplier,830.71,True
+2025-12-03,Payroll,Wages,Employees,15349.85,True
+2025-12-03,Payroll,Employer payroll taxes,Tax agencies,1243.34,True
+2025-12-05,Bill,Temp agency labor,Staffing agency,1075.2,True

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Labor Cost Plan: What If</title>
+<meta name="description" content="Try your own assumptions on a labor cost plan: hires, breakage, raises and workers' comp. Synthetic data.">
+<style>
+:root {
+  --bg: #f7f7f5; --card: #ffffff; --ink: #1d2433; --muted: #5b6475; --line: #e3e5ea;
+  --gain: #1f7a5a; --gain-soft: #d6efe5; --cost: #b42318; --cost-soft: #f8dcd9; --accent: #344054;
+  --track: #d0d5dd;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12151b; --card: #1a1f27; --ink: #e8eaee; --muted: #9aa3b2; --line: #2b313c;
+    --gain: #4cc49a; --gain-soft: #173a2e; --cost: #f0786b; --cost-soft: #3d1f1c; --accent: #c9d1de; --track: #3a414d;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12151b; --card: #1a1f27; --ink: #e8eaee; --muted: #9aa3b2; --line: #2b313c;
+  --gain: #4cc49a; --gain-soft: #173a2e; --cost: #f0786b; --cost-soft: #3d1f1c; --accent: #c9d1de; --track: #3a414d;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+       font: 15px/1.5 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 32px 16px 48px; }
+header h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -0.01em; }
+header p { margin: 0; color: var(--muted); max-width: 70ch; }
+header a { color: inherit; }
+.grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 20px; margin-top: 24px; }
+@media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 0 0 14px; font-weight: 600; }
+.control { margin-bottom: 18px; }
+.control:last-child { margin-bottom: 0; }
+.control label { display: flex; justify-content: space-between; gap: 12px; font-weight: 600; margin-bottom: 6px; }
+.control label output { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--accent); }
+.hint { color: var(--muted); font-size: 13px; margin-top: 4px; }
+input[type=range] { width: 100%; accent-color: var(--accent); }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.seg button { border: 0; background: transparent; color: var(--ink); padding: 6px 16px; font: inherit; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--card); }
+.toggles { display: flex; flex-wrap: wrap; gap: 10px 20px; }
+.toggles label { display: flex; align-items: center; gap: 8px; font-weight: 600; cursor: pointer; }
+.toggles input { width: 18px; height: 18px; accent-color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--line); margin: 18px 0; }
+.net { font-size: 40px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; line-height: 1.1; }
+.net.pos { color: var(--gain); } .net.neg { color: var(--cost); }
+.netlabel { color: var(--muted); margin-bottom: 18px; }
+.rows { display: grid; gap: 12px; }
+.row .top { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; }
+.row .top span:last-child { font-variant-numeric: tabular-nums; font-weight: 600; }
+.bar { height: 10px; border-radius: 5px; background: var(--line); margin-top: 5px; overflow: hidden; }
+.bar > div { height: 100%; border-radius: 5px; transition: width 0.15s; }
+.gain > div { background: var(--gain); } .cost > div { background: var(--cost); }
+.cover { margin-top: 18px; padding: 12px 14px; border-radius: 8px; background: var(--bg); font-size: 14px; }
+.note { color: var(--muted); font-size: 13px; margin-top: 20px; }
+.note a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Labor cost plan: what if?</h1>
+    <p>A company covers a staffing gap with overtime and agency temps, and loses money to breakage on late-week move-backs. The plan: hire for the steady gap, schedule risky work early, put a leader on every crew, and pay raises only if crews hit their breakage targets. Change the assumptions and see how a year's money comes out. All data is synthetic. <a href="https://github.com/AidenCommits/labor-cost-pilot">Code, paper and simulation on GitHub</a>.</p>
+  </header>
+
+  <div class="grid">
+    <section class="card" aria-label="Assumptions">
+      <h2>Assumptions</h2>
+      <div class="control">
+        <label>Field hires <span class="seg" role="group" aria-label="Field hires" id="hires">
+          <button type="button" data-v="0" aria-pressed="false">0</button><button type="button" data-v="1" aria-pressed="false">1</button><button type="button" data-v="2" aria-pressed="true">2</button></span></label>
+        <div class="hint">The first takes about 40 overtime hours a week, the second about 40 agency hours.</div>
+      </div>
+      <div class="control">
+        <label for="retention">Hires who stay past 90 days <output id="retentionOut"></output></label>
+        <input type="range" id="retention" min="10" max="100" step="5" value="55">
+        <div class="hint">Most new hires leave within 90 days today. A replaced quit covers about half the year.</div>
+      </div>
+      <div class="control">
+        <label for="drop">Breakage cut <output id="dropOut"></output></label>
+        <input type="range" id="drop" min="0" max="80" step="5" value="50">
+        <div class="hint">From scheduling move-backs early and a leader on every crew.</div>
+      </div>
+      <div class="control">
+        <label for="wc">Workers' comp rate <output id="wcOut"></output></label>
+        <input type="range" id="wc" min="4" max="18" step="1" value="11">
+        <div class="hint">The least certain input. It raises the cost of every employee hour.</div>
+      </div>
+      <hr>
+      <div class="control">
+        <div class="toggles">
+          <label><input type="checkbox" id="leadsPass" checked> Crew-lead crews pass</label>
+          <label><input type="checkbox" id="techsPass" checked> Job-led crews pass</label>
+        </div>
+        <div class="hint">Raises are paid only to groups whose crews hit their targets.</div>
+      </div>
+      <div class="control">
+        <label for="leadRaise">Crew lead raise <output id="leadRaiseOut"></output></label>
+        <input type="range" id="leadRaise" min="0" max="3" step="0.25" value="2">
+      </div>
+      <div class="control">
+        <label for="floor">Pay floor for techs past 90 days <output id="floorOut"></output></label>
+        <input type="range" id="floor" min="15.5" max="18" step="0.25" value="17">
+      </div>
+    </section>
+
+    <section class="card" aria-label="Result" aria-live="polite">
+      <h2>One year</h2>
+      <div class="net" id="net"></div>
+      <div class="netlabel" id="netLabel"></div>
+      <div class="rows">
+        <div class="row"><div class="top"><span>Saved: hires covering premium hours</span><span id="hiresV"></span></div><div class="bar gain"><div id="hiresB"></div></div></div>
+        <div class="row"><div class="top"><span>Saved: less breakage</span><span id="breakV"></span></div><div class="bar gain"><div id="breakB"></div></div></div>
+        <div class="row"><div class="top"><span>Cost: raises, ongoing</span><span id="raiseV"></span></div><div class="bar cost"><div id="raiseB"></div></div></div>
+      </div>
+      <div class="cover" id="cover"></div>
+      <p class="note">This page prices one set of assumptions. The <a href="https://github.com/AidenCommits/labor-cost-pilot/blob/main/notebooks/04_pilot_simulation.ipynb">simulation notebook</a> runs 20,000 pilots with every assumption uncertain at once, and checks whether 13 weeks of data can even tell a real improvement from luck. Figures use the same formulas as the Python model.</p>
+    </section>
+  </div>
+</main>
+<script src="params.js"></script>
+<script src="model.js"></script>
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const money = (v) => (v < 0 ? "−" : "") + "$" + Math.round(Math.abs(v)).toLocaleString("en-US");
+  let hires = 2;
+  document.querySelectorAll("#hires button").forEach((b) => b.addEventListener("click", () => {
+    hires = +b.dataset.v;
+    document.querySelectorAll("#hires button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    update();
+  }));
+  ["retention", "drop", "wc", "leadRaise", "floor", "leadsPass", "techsPass"].forEach((id) => $(id).addEventListener("input", update));
+
+  function update() {
+    const x = { hires: hires, retention: $("retention").value / 100, breakageDrop: $("drop").value / 100,
+                wc: $("wc").value / 100, leadsPass: $("leadsPass").checked, techsPass: $("techsPass").checked,
+                leadRaise: +$("leadRaise").value, techFloor: +$("floor").value };
+    $("retentionOut").textContent = $("retention").value + "%";
+    $("dropOut").textContent = $("drop").value + "%";
+    $("wcOut").textContent = $("wc").value + "%";
+    $("leadRaiseOut").textContent = "$" + x.leadRaise.toFixed(2) + "/hr";
+    $("floorOut").textContent = "$" + x.techFloor.toFixed(2) + "/hr";
+    const r = whatIf(PARAMS, x);
+    $("net").textContent = (r.net >= 0 ? "+" : "") + money(r.net);
+    $("net").className = "net " + (r.net >= 0 ? "pos" : "neg");
+    $("netLabel").textContent = r.net >= 0 ? "net savings per year, after raises" : "net cost per year, after raises";
+    const max = Math.max(r.hires, r.breakage, r.raises, 1);
+    [["hires", r.hires], ["break", r.breakage], ["raise", r.raises]].forEach(([k, v]) => {
+      $(k + "V").textContent = money(v);
+      $(k + "B").style.width = (Math.max(v, 0) / max * 100) + "%";
+    });
+    const saved = r.hires + r.breakage;
+    $("cover").textContent = r.raises > 0
+      ? "Savings cover " + Math.round(saved / r.raises * 100) + "% of the raises. Plus a one-time crew lead bonus of " + money(r.bonus) + ". Fewer early quits aren't counted."
+      : "No raises are paid, so every dollar saved is kept.";
+  }
+  update();
+})();
+</script>
+</body>
+</html>
